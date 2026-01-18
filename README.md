@@ -90,15 +90,7 @@ AWS Certified Cloud Practitioner • Azure Developer Associate • Red Hat Certi
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thokalasaisushma&show_icons=true&theme=tokyonight" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thokalasaisushma&layout=compact&theme=tokyonight" />
-</p>
 
----
 
 <p align="center">
   ⭐ Always learning. Always building.
